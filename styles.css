@@ -21,40 +21,4 @@
 .hero-proof span{font-size:9px;line-height:1.4}
 @media(max-width:960px) and (min-width:701px){.hero h1{max-width:460px;font-size:clamp(43px,5vw,52px)}.hero-proof{margin-top:23px}}
 
-/* Sky-blue brand palette and legible desktop proof-card rhythm. */
-:root{--paper:#f3f9fc;--line:#d8e9f1;--accent:#1684b2}
-body,.hero{background-color:var(--paper)}
-.hero:before{background:radial-gradient(ellipse at 9% 80%,rgba(255,255,255,.94),transparent 53%),linear-gradient(90deg,#f3f9fc 0%,#f3f9fc 43%,rgba(243,249,252,.76) 57%,transparent 75%)}
-.hero h1 em,.intro-copy h2 em,.journey-heading h2 em,.properties-heading h2 em,.closing-copy h2 em,.faq-heading h2 em{color:#45acd7}
-.brand-symbol span,.text-arrow span,.service-icon,.guidance-mark,.faq-symbol{color:#1684b2}
-.nav-cta,.button-dark,.category-chip:hover,.category-chip.is-active{background:#087da8;border-color:#087da8;color:#fff;box-shadow:0 6px 18px #087da833}
-.nav-cta:hover,.button-dark:hover{background:#066b91}
-.button-glass{border-color:#bfe6f5;background:rgba(255,255,255,.72);color:#126c91}
-.button-glass:hover{background:#e9f8ff;box-shadow:0 9px 22px #1684b222}
-.category-chip{border-color:#c6e0eb;color:#27718f;background:#ffffffc9}
-.hero-proof{border-color:#cae9f5;background:rgba(247,252,255,.88);box-shadow:0 8px 27px #167fac1c,inset 0 1px 0 #fff}
-.hero-proof strong{font-size:11px;line-height:1.35;white-space:normal}
-.hero-proof span{font-size:9px;line-height:1.45;white-space:normal}
-.proof-icon{background:#087da8}
-.proof-divider{background:#c4dfe9}
-.intro-section,.faq-section,.properties-section{background:#fff}
-.journey-section,.closing-section,.contact-section{background:#edf7fb}
-.service-card{border-color:#e1f1f7;background:rgba(255,255,255,.82);box-shadow:0 8px 25px #167fac0e,inset 0 1px 0 #fff}
-.service-card:hover{box-shadow:0 16px 32px #167fac20}
-.service-icon{border-color:#c9e6f1;background:#f1faff}
-.guidance-grid>div{border-color:#d9eaf2;background:#f6fbfd}
-.property-image{border-color:#dcecf3}
-.property-kind,.property-arrow{background:#087da86b;border-color:#d5f0fa}
-.faq-item.is-open{box-shadow:0 6px 20px #1684b216}
-.contact-panel{background:linear-gradient(128deg,#087da8,#159bc8);box-shadow:0 18px 50px #087da82b}
-.contact-copy h2 em{color:#bdeeff}
-.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:#38a9d3;box-shadow:0 0 0 3px #38a9d326}
-.contact-note>span{border-color:#9bdaf0}
-.site-footer{background:#092f43}
-.site-footer .brand-symbol span{color:#6ecbf0}
-.site-footer .brand-name small{color:#a8cddd}
-.site-footer>p,.site-footer nav{color:#d7edf5}
-.footer-note{border-color:#b6eaff33;color:#a9c8d5}
-@media(min-width:961px){.hero-visual{width:49%}.hero-copy>h1{max-width:600px;font-size:clamp(48px,4.8vw,64px)}}
-@media(min-width:701px){.intro-section{padding-top:66px}}
 
