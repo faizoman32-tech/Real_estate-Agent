@@ -29,4 +29,40 @@
 .intro-copy{padding:clamp(20px,3vw,42px);border:1px solid rgba(255,255,255,.9);border-radius:14px;background:rgba(255,255,255,.76);box-shadow:0 18px 48px #17221c18,inset 0 1px 0 #fff;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
 @media(max-width:700px){.intro-copy{padding:22px 18px}}
 
+/* Midnight navy and champagne gold palette. */
+:root{--ink:#142033;--muted:#69717c;--line:#ded8ca;--paper:#f5f3ed;--white:#fff;--accent:#b99b62}
+body{background:var(--paper);color:var(--ink)}
+.hero{background:var(--paper);color:var(--ink)}
+.hero:before{background:radial-gradient(ellipse at 9% 80%,rgba(255,255,255,.92),transparent 53%),linear-gradient(90deg,#f5f3ed 0%,#f5f3ed 43%,rgba(245,243,237,.76) 57%,transparent 75%)}
+.architecture-wash{background:linear-gradient(90deg,rgba(245,243,237,.8),transparent 43%),linear-gradient(0deg,rgba(20,32,51,.35),transparent 29%)}
+.brand-symbol span,.main-nav a:not(.nav-cta):hover,.text-arrow span,.service-icon,.guidance-mark,.faq-symbol{color:#a98a50}
+.hero h1 em,.intro-copy h2 em,.journey-heading h2 em,.properties-heading h2 em,.closing-copy h2 em,.faq-heading h2 em{color:#ad8f55}
+.nav-cta,.button-dark,.category-chip:hover,.category-chip.is-active{background:#142033;border-color:#142033;color:#fff;box-shadow:0 6px 18px #1420332e}
+.nav-cta:hover,.button-dark:hover{background:#23344c}
+.button-glass{border-color:#d6c49f;background:rgba(255,255,255,.66);color:#142033}
+.button-glass:hover{background:#fffaf0;box-shadow:0 9px 22px #9b7d4522}
+.category-chip{border-color:#ded6c6;color:#555b63;background:#ffffffb5}
+.hero-proof{border-color:#ded1b3;background:rgba(255,255,255,.76);box-shadow:0 8px 27px #30251415,inset 0 1px 0 #fff}
+.proof-icon{background:#142033}
+.proof-divider{background:#dfd6c5}
+.intro-section{background:#eeece5}
+.intro-section:after{background:linear-gradient(100deg,rgba(245,243,237,.89),rgba(245,243,237,.79))}
+.intro-copy{border-color:#fffdf7;background:rgba(255,253,247,.79);box-shadow:0 18px 48px #2420161a,inset 0 1px 0 #fff}
+.journey-section,.closing-section,.contact-section{background:#efede6}
+.service-card{border-color:#e8e2d5;background:rgba(255,255,255,.8);box-shadow:0 8px 25px #2420160c,inset 0 1px 0 #fff}
+.service-card:hover{box-shadow:0 16px 32px #24201618}
+.service-icon{border-color:#e2d7bf;background:#faf8f2}
+.guidance-grid>div{border-color:#e4dfd4;background:#faf9f5}
+.property-image{border-color:#e7e3da}
+.property-kind,.property-arrow{background:#1420337a;border-color:#ffffffa1}
+.faq-item.is-open{box-shadow:0 6px 20px #342b1b10}
+.contact-panel{background:linear-gradient(128deg,#111b2c,#1d2b3e);box-shadow:0 18px 50px #111b2c28}
+.contact-copy h2 em{color:#d8c397}
+.contact-note>span{border-color:#bda773}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:#b99b62;box-shadow:0 0 0 3px #b99b6224}
+.site-footer{background:#101a2a}
+.site-footer .brand-symbol span{color:#d4bd8b}
+.site-footer .brand-name small{color:#d2c8b1}
+.footer-note{border-color:#ffffff24}
+
 
