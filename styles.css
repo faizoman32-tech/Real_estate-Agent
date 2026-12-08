@@ -13,4 +13,11 @@
 .hero-image-caption{font-size:8px;text-shadow:0 1px 8px #0009}
 @media(max-width:960px){.hero-agent-frame{right:8%;bottom:9%;width:43%;height:68%}}
 @media(max-width:700px){.hero-agent-frame{right:7%;bottom:8%;width:42%;height:69%;padding:6px;border-radius:6px}.hero-agent-frame:before{inset:-8px 8px 8px -8px}.hero-agent-frame img{border-radius:2px}.agent-photo-tag{left:9px;bottom:9px;padding:9px 10px 9px 23px;font-size:6px}.agent-photo-tag:before{left:10px;width:5px;height:5px}.hero-image-caption{font-size:6px}}
+@media(min-width:961px){.hero-visual{width:49%}.hero-copy>h1{max-width:600px;font-size:clamp(48px,4.8vw,64px)}}
+@media(min-width:701px){.intro-section{padding-top:66px}}
+.hero-proof{display:grid;grid-template-columns:38px minmax(0,1fr) 1px minmax(0,1.45fr);gap:12px;width:100%;max-width:510px!important;margin-top:28px;padding:14px 16px;min-height:70px}
+.hero-proof>div:nth-child(2),.hero-proof>div:nth-child(4){min-width:0;gap:5px}
+.hero-proof strong{font-size:11px;line-height:1.3}
+.hero-proof span{font-size:9px;line-height:1.4}
+@media(max-width:960px) and (min-width:701px){.hero h1{max-width:460px;font-size:clamp(43px,5vw,52px)}.hero-proof{margin-top:23px}}
 
